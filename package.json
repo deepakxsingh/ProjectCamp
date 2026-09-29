@@ -1,0 +1,25 @@
+{
+  "name": "projectcamp",
+  "version": "1.0.0",
+  "description": "A project Managment Platform , it is a Restful API service designed to support collabrate project management . ",
+  "keywords": [
+    "Backend",
+    "API"
+  ],
+  "homepage": "https://github.com/deepakxsingh/ProjectCamp#readme",
+  "bugs": {
+    "url": "https://github.com/deepakxsingh/ProjectCamp/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/deepakxsingh/ProjectCamp.git"
+  },
+  "license": "ISC",
+  "author": "Deepak",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    
+    "dev": "node index.js"
+  }
+}
